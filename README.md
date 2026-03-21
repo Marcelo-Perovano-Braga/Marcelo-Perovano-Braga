@@ -35,7 +35,6 @@
   **1. Tradução de Biossinais com IA**
   - **Descrição:** Minha pesquisa principal foca no desenvolvimento de modelos de deep learning para traduzir sinais biológicos brutos (como EEG ou EMG) em dados digitais estruturados para análise.
   - **Tecnologias:** Python, TensorFlow.
-  - _(O repositório deste projeto é privado, pois faz parte de um trabalho acadêmico em andamento)_
 
   **2. Navegação em Bancos de Dados com IA**
   - **Descrição:** Um projeto que utiliza agentes de IA para permitir a interação com bancos de dados através de linguagem natural, possibilitando que usuários consultem informações de forma rápida e fácil, sem precisar escrever SQL.
