@@ -68,7 +68,7 @@
   ### 🔗 Conecte-se Comigo
 
   <p align="left">
-    <a href="URL_TO_YOUR_LINKEDIN_PROFILE" target="_blank">
+    <a href="https://www.linkedin.com/in/marceloperovanobraga/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
     </a>
     <a href="https://www.instagram.com/marceloperovanobraga" target="_blank">
